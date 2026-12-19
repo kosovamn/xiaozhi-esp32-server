@@ -242,7 +242,7 @@ selected_module:
   # 语音识别模块，默认使用FunASR本地模型
   ASR: FunASR
   # 将根据配置名称对应的type调用实际的LLM适配器
-  LLM: ChatGLMLLM
+  LLM: AliLLM
   # 视觉语言大模型
   VLLM: ChatGLMVLLM
   # TTS将根据配置名称对应的type调用实际的TTS适配器
@@ -625,7 +625,7 @@ LLM:
     # 可在这里找到你的 api_key https://bailian.console.aliyun.com/?apiKey=1#/api-key
     base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
     model_name: qwen-flash
-    api_key: 你的阿里云百炼API密钥
+    api_key: AIzaSyA2hAfMO6SfodM_F8DMUSAcC9aQihP5UW0
     temperature: 0.7  # 温度值
     max_tokens: 500   # 最大生成token数
     top_p: 1
