@@ -1,0 +1,3 @@
+# Local override of ../config.yaml, required at startup (config/settings.py).
+# Keep API keys out of this file; add overrides here as needed.
+read_config_from_api: false
